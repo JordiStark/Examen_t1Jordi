@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Estructurar Esquema de Datos",
+    "descripcion": "Preparar el diseño de las tablas y sus claves",
+    "estado": "PENDIENTE",
+    "prioridad": "MEDIA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Construir Módulo Backend",
+    "descripcion": "Implementar la capa lógica y los controladores necesarios",
+    "estado": "EN_REVISION",
+    "prioridad": "ALTA",
+    "proyectoId": 2
+  }
+]
